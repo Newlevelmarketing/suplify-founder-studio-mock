@@ -969,6 +969,10 @@ svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.35;strok
 .psearch svg{width:14px;height:14px;fill:none;stroke:#8b8f8c;stroke-width:1.5;flex-shrink:0}
 .psearch input{flex:1;min-width:0;background:transparent;border:0;outline:0;color:#eee;font:inherit;font-size:13px}
 #pageList{display:flex;flex-direction:column;gap:10px}.pnone{color:#8b8f8c;font-size:13px;text-align:center;padding:16px 0;margin:0}
+
+.compose-row{margin-top:14px;gap:12px}
+.compose-box .mic{width:32px;height:32px;border:0;background:transparent;color:#bfc3c0;flex-shrink:0}
+.compose-box .mic:hover{color:#fff;background:rgba(255,255,255,.06)}
 </style></head><body><div class="app" id="app">
 
   <!-- LEFT: Shop-Name, Credits, Chat, Eingabe -->
@@ -1059,6 +1063,7 @@ svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.35;strok
           <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10.8 5.2 6.1 9.9a1.6 1.6 0 0 0 2.3 2.3l4.9-4.9a3.2 3.2 0 0 0-4.5-4.5L3.6 8a4.8 4.8 0 0 0 6.8 6.8l4-4"/></svg>
         </button>
         <textarea rows="1" placeholder="Beschreib eine Änderung…" aria-label="Beschreib eine Änderung"></textarea>
+        <button class="mic" type="button" title="Sprechen" aria-label="Sprechen"><svg viewBox="0 0 16 16"><rect x="6" y="2" width="4" height="8" rx="2"/><path d="M3.5 8a4.5 4.5 0 0 0 9 0M8 12.5V14"/></svg></button>
         <button class="send" type="submit" title="Senden" aria-label="Senden">
           <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.2 7.6 13.4 2.6 8.6 13.6 7.4 9.2z"/></svg>
         </button>
@@ -1066,9 +1071,7 @@ svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.35;strok
       <div class="compose-row">
         <div class="team"><div class="team-h"><span>Dein KI-Team</span><button type="button" class="team-all">Alle zeigen</button></div><div class="agents" role="group" aria-label="Agent"><button type="button" class="ag on" data-agent="developer" title="Bauen · Baut und ändert deinen Shop"><span class="av" data-agent="developer"><svg viewBox="0 0 256 256"><path d="M71.68,97.22,34.74,128l36.94,30.78a12,12,0,1,1-15.36,18.44l-48-40a12,12,0,0,1,0-18.44l48-40A12,12,0,0,1,71.68,97.22Zm176,21.56-48-40a12,12,0,1,0-15.36,18.44L221.26,128l-36.94,30.78a12,12,0,1,0,15.36,18.44l48-40a12,12,0,0,0,0-18.44ZM164.1,28.72a12,12,0,0,0-15.38,7.18l-64,176a12,12,0,0,0,7.18,15.37A11.79,11.79,0,0,0,96,228a12,12,0,0,0,11.28-7.9l64-176A12,12,0,0,0,164.1,28.72Z" fill="#fff"/></svg></span><span class="nm">Bauen</span></button><button type="button" class="ag" data-agent="manager" title="Manager · Plant und hat alles im Blick"><span class="av" data-agent="manager"><svg viewBox="0 0 24 24"><path d="M12 6.4c.44 3 2.66 5.16 5.6 5.6-2.94.44-5.16 2.6-5.6 5.6-.44-3-2.66-5.16-5.6-5.6 2.94-.44 5.16-2.6 5.6-5.6z" fill="#fff"/></svg></span><span class="nm">Manager</span></button><button type="button" class="ag" data-agent="marketing" title="Marketing · Anzeigen und Social Media"><span class="av" data-agent="marketing"><svg viewBox="0 0 256 256"><path d="M200,72H160.2c-2.91-.17-53.62-3.74-101.91-44.24A16,16,0,0,0,32,40V200a16,16,0,0,0,26.29,12.25c37.77-31.68,77-40.76,93.71-43.3v31.72A16,16,0,0,0,159.12,214l11,7.33A16,16,0,0,0,194.5,212l11.77-44.36A48,48,0,0,0,200,72ZM179,207.89l0,.11-11-7.33V168h21.6ZM200,152H168V88h32a32,32,0,1,1,0,64Z" fill="#fff"/></svg></span><span class="nm">Marketing</span></button><button type="button" class="ag" data-agent="email" title="E-Mail · Newsletter und Mails"><span class="av" data-agent="email"><svg viewBox="0 0 256 256"><path d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48ZM98.71,128,40,181.81V74.19Zm11.84,10.85,12,11.05a8,8,0,0,0,10.82,0l12-11.05,58,53.15H52.57ZM157.29,128,216,74.18V181.82Z" fill="#fff"/></svg></span><span class="nm">E-Mail</span></button><button type="button" class="ag" data-agent="support" title="Support · Antwortet deinen Kunden"><span class="av" data-agent="support"><svg viewBox="0 0 256 256"><path d="M232,128v80a40,40,0,0,1-40,40H136a8,8,0,0,1,0-16h56a24,24,0,0,0,24-24H192a24,24,0,0,1-24-24V144a24,24,0,0,1,24-24h23.65A88,88,0,0,0,66,65.54,87.29,87.29,0,0,0,40.36,120H64a24,24,0,0,1,24,24v40a24,24,0,0,1-24,24H48a24,24,0,0,1-24-24V128A104.11,104.11,0,0,1,201.89,54.66,103.41,103.41,0,0,1,232,128Z" fill="#fff"/></svg></span><span class="nm">Support</span></button></div></div>
         <div class="tools-row"><button class="plus" type="button" title="Hinzufügen" aria-label="Hinzufügen">+</button>
-        <label class="model-pick" title="Welches Modell die nächste Anfrage macht"><select aria-label="Modell"><option selected>Standard</option><option>Fable</option><option>Sonnet</option><option>GPT Astra</option></select></label>
-        <span class="spacer"></span>
-        <button class="mic" type="button" title="Sprechen" aria-label="Sprechen"><svg viewBox="0 0 16 16"><rect x="6" y="2" width="4" height="8" rx="2"/><path d="M3.5 8a4.5 4.5 0 0 0 9 0M8 12.5V14"/></svg></button></div>
+        <label class="model-pick" title="Welches Modell die nächste Anfrage macht"><select aria-label="Modell"><option selected>Standard</option><option>Fable</option><option>Sonnet</option><option>GPT Astra</option></select></label></div>
       </div>
     </form>
   </aside>
@@ -1264,6 +1267,7 @@ svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.35;strok
       <div class="compose-box">
         <button class="clip" type="button" aria-label="Foto oder Datei anhängen"><svg viewBox="0 0 16 16"><path d="M10.8 5.2 6.1 9.9a1.6 1.6 0 0 0 2.3 2.3l4.9-4.9a3.2 3.2 0 0 0-4.5-4.5L3.6 8a4.8 4.8 0 0 0 6.8 6.8l4-4"/></svg></button>
         <textarea rows="1" placeholder="Beschreib eine Änderung…" aria-label="Beschreib eine Änderung"></textarea>
+        <button class="mic" type="button" title="Sprechen" aria-label="Sprechen"><svg viewBox="0 0 16 16"><rect x="6" y="2" width="4" height="8" rx="2"/><path d="M3.5 8a4.5 4.5 0 0 0 9 0M8 12.5V14"/></svg></button>
         <button class="send" type="submit" aria-label="Senden"><svg viewBox="0 0 16 16"><path d="M2.2 7.6 13.4 2.6 8.6 13.6 7.4 9.2z"/></svg></button>
       </div>
       <div class="compose-row">
