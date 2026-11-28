@@ -984,6 +984,20 @@ svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.35;strok
 
 .team-model select{height:26px;font-size:12px;padding:0 24px 0 10px;border-radius:8px;background-color:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#eee}
 .team-model{margin:0}
+/* left-align + one frame style for Vorschau/Code, Übersicht, page pill */
+.topbar::before{display:none!important;content:none!important}
+.topbar{padding-left:12px}
+.viewseg,.ovbtn,.addrpill,.seg.devices{height:30px;box-sizing:border-box;background:var(--panel-2);border:1px solid var(--line);border-radius:9px}
+.viewseg{padding:2px}
+.ovbtn{padding:0 11px;font-size:11.5px;font-weight:500;color:var(--muted)}
+.ovbtn:hover{color:var(--text)}
+.ovbtn.on{background:#1d2a24;color:var(--green-hi);box-shadow:inset 0 0 0 1px rgba(0,173,80,.25)}
+.addrpill{min-width:240px;border-radius:9px}
+.addrpill .rl{height:28px;width:32px}
+.addrpill .addrbtn{height:28px;border-radius:0 9px 9px 0}
+.addrpill .addrbtn span{font-size:12px}
+@media (max-width:1400px){.addrpill{min-width:150px!important}.tb-mid{gap:6px}.topbar{gap:6px}#shareBtn{padding:0 9px}}
+@media (max-width:1320px){.ovbtn{font-size:0!important;gap:0!important;padding:0 8px!important}#openTabBtn{display:none!important}}
 </style></head><body><div class="app" id="app">
 
   <!-- LEFT: Shop-Name, Credits, Chat, Eingabe -->
