@@ -870,6 +870,32 @@ svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.35;strok
 @media (max-width:1540px){.addrseg,#openTabBtn{display:none}}
 .sharepop .mem em{display:inline-block!important;width:auto!important;padding:1px 5px!important;margin-left:6px}
 .sharepop .who b{display:inline}
+
+.addrseg2{position:relative}.addrbtn{display:flex;align-items:center;gap:8px;min-width:260px;height:30px;padding:0 10px;border-radius:9px;border:1px solid rgba(255,255,255,.14);background:#0d0e0e;color:#e8e8e6;cursor:pointer}
+.addrbtn code{flex:1;text-align:left;font:12px ui-monospace,Menlo,monospace;color:#c3e88d}.addrbtn .chev{width:10px;height:10px;fill:none;stroke:currentColor;stroke-width:1.4}
+.addrmenu{position:absolute;top:36px;left:0;width:420px;max-height:70vh;overflow:auto;z-index:60;background:#121313;border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:8px;box-shadow:0 18px 40px rgba(0,0,0,.5)}
+.addrmenu .grp{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#8b8f8c;margin:12px 10px 6px}
+.addrmenu button{all:unset;display:flex;align-items:center;gap:12px;width:calc(100% - 20px);padding:8px 10px;border-radius:7px;cursor:pointer;font-size:13px;color:#e8e8e6}
+.addrmenu button:hover,.addrmenu button.on{background:rgba(255,255,255,.06)}
+.addrmenu button code{color:#8b8f8c;font:12px ui-monospace,Menlo,monospace}.addrmenu button em{margin-left:auto;font-style:normal;font-size:11px;color:#d6a35c;border:1px solid rgba(214,163,92,.4);border-radius:6px;padding:1px 6px}
+@media (max-width:1540px){.addrseg2{display:block!important}}
+
+.compose-row{flex-wrap:wrap;row-gap:8px}
+.agents{display:flex;gap:4px;align-items:center}
+.ag{all:unset;display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 9px 0 3px;border-radius:999px;cursor:pointer;color:#bfc3c0;font-size:12px;border:1px solid transparent}
+.ag .nm{display:none}.ag.on{border-color:rgba(255,255,255,.16);background:rgba(255,255,255,.06);color:#fff}.ag.on .nm{display:inline}
+.ag:not(.on){padding:0 3px}.ag:not(.on) .av{opacity:.75}.ag:hover .av{opacity:1}
+.av{width:24px;height:24px;border-radius:50%;display:inline-grid;place-items:center;flex-shrink:0;background:radial-gradient(circle at 32% 26%,var(--a1) 0%,var(--a2) 35%,var(--a3) 75%,var(--a4) 100%);box-shadow:inset 0 0 0 .8px rgba(255,255,255,.28),inset 0 -2px 5px rgba(0,0,0,.18)}
+.av svg{width:14px;height:14px}
+.av[data-agent=manager]{--a1:#c9f2df;--a2:#3fbf8a;--a3:#17795b;--a4:#0b3d2e}
+.av[data-agent=developer]{--a1:#e3e6ff;--a2:#7a84f4;--a3:#4048c4;--a4:#1f2266}
+.av[data-agent=support]{--a1:#dcf3ff;--a2:#43b0e2;--a3:#146c9e;--a4:#0a3652}
+.av[data-agent=marketing]{--a1:#fff3cf;--a2:#f5b83d;--a3:#c77d0a;--a4:#5c3405}
+.av[data-agent=email]{--a1:#ffe9dc;--a2:#f39066;--a3:#c54a35;--a4:#6a1e18}
+.model-pick > span{display:none}
+@media (max-width:1600px){.addrbtn{min-width:200px}#changesBtn{font-size:0;gap:0}#changesBtn svg{width:15px;height:15px}#changesBtn .badge{font-size:11px;margin-left:4px}}
+.addrmenu button span{color:#e8e8e6}
+@media (max-width:1600px){.addrbtn{min-width:170px}.topbar{padding-right:14px}}
 </style></head><body><div class="app" id="app">
 
   <!-- LEFT: Shop-Name, Credits, Chat, Eingabe -->
@@ -951,28 +977,26 @@ svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.35;strok
       </div>
       <div class="compose-row">
         <button class="plus" type="button" title="Hinzufügen" aria-label="Hinzufügen">+</button>
-        <label class="model-pick agent-pick" title="Welcher Agent die Anfrage bekommt"><select aria-label="Agent"><option selected>Bauen</option><option>Manager</option><option>Marketing-Agent</option><option>E-Mail-Agent</option><option>Support-Agent</option></select></label>
+        <div class="agents" role="group" aria-label="Agent"><button type="button" class="ag on" data-agent="developer" title="Bauen"><span class="av" data-agent="developer"><svg viewBox="0 0 16 16"><path d="M6 5 3 8l3 3M10 5l3 3-3 3" stroke="#fff" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="nm">Bauen</span></button><button type="button" class="ag" data-agent="manager" title="Manager"><span class="av" data-agent="manager"><svg viewBox="0 0 16 16"><path d="M8 2.5 13 5.3v5.4L8 13.5 3 10.7V5.3z" fill="#fff" fill-opacity=".9"/><circle cx="8" cy="8" r="1.8" fill="#17795b"/></svg></span><span class="nm">Manager</span></button><button type="button" class="ag" data-agent="marketing" title="Marketing"><span class="av" data-agent="marketing"><svg viewBox="0 0 16 16"><path d="M3 6.5h2.5L11 3.5v9L5.5 9.5H3z" fill="#fff"/><path d="M5.5 9.5 6.5 13h1.6" stroke="#fff" stroke-width="1.4" fill="none"/></svg></span><span class="nm">Marketing</span></button><button type="button" class="ag" data-agent="email" title="E-Mail"><span class="av" data-agent="email"><svg viewBox="0 0 16 16"><rect x="2.5" y="4" width="11" height="8" rx="1.4" fill="#fff"/><path d="m3 4.8 5 3.7 5-3.7" stroke="#c54a35" stroke-width="1.2" fill="none"/></svg></span><span class="nm">E-Mail</span></button><button type="button" class="ag" data-agent="support" title="Support"><span class="av" data-agent="support"><svg viewBox="0 0 16 16"><path d="M3.5 9V8a4.5 4.5 0 0 1 9 0v1" stroke="#fff" stroke-width="1.5" fill="none"/><rect x="2.5" y="8.5" width="2.6" height="4" rx="1.2" fill="#fff"/><rect x="10.9" y="8.5" width="2.6" height="4" rx="1.2" fill="#fff"/></svg></span><span class="nm">Support</span></button></div>
         <label class="model-pick" title="Welches Modell die nächste Anfrage macht"><select aria-label="Modell"><option selected>Standard</option><option>Fable</option><option>Sonnet</option><option>GPT Astra</option></select></label>
         <span class="spacer"></span>
         <button class="mic" type="button" title="Sprechen" aria-label="Sprechen"><svg viewBox="0 0 16 16"><rect x="6" y="2" width="4" height="8" rx="2"/><path d="M3.5 8a4.5 4.5 0 0 0 9 0M8 12.5V14"/></svg></button>
       </div>
-      <p class="compose-hint cost-hint"><span class="coin"></span>ca. 8–15 Credits pro Nachricht · erst nach deinem Tippen</p>
     </form>
   </aside>
 
   <!-- RIGHT: Leiste oben + Vorschau -->
   <main class="stage">
     <div class="topbar">
+      <button class="icobtn" id="reloadBtn" title="Vorschau neu laden" aria-label="Neu laden">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8a5 5 0 1 1-1.6-3.7M13.2 2.6v3.2h-3.2"/></svg>
+      </button>
+      <div class="seg addrseg2" id="addrSeg">
+        <button class="addrbtn" id="addrBtn" aria-haspopup="menu"><code id="addrInput">/</code><svg class="chev" viewBox="0 0 12 12"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button>
+        <div class="menu addrmenu" id="screenMenu" hidden role="menu"><div class="grp">Zuletzt besucht</div><button class="on" data-page="Startseite"><span>Startseite</span><code>/</code></button><button class="" data-page="Ferrona Elektrolyt"><span>Ferrona Elektrolyt</span><code>/produkte/ferrona-elektrolyt</code></button><button class="" data-page="Über uns"><span>Über uns</span><code>/ueber-uns</code></button><div class="grp">Shop</div><button class="" data-page="Startseite"><span>Startseite</span><code>/</code></button><button class="" data-page="Alle Produkte"><span>Alle Produkte</span><code>/produkte</code></button><button class="" data-page="Über uns"><span>Über uns</span><code>/ueber-uns</code></button><button class="" data-page="FAQ"><span>FAQ</span><code>/faq</code></button><button class="" data-page="Blog"><span>Blog</span><code>/blog</code></button><div class="grp">Produktseiten</div><button class="" data-page="Ferrona Elektrolyt"><span>Ferrona Elektrolyt</span><code>/produkte/ferrona-elektrolyt</code></button><button class="" data-page="Kreatin Monohydrat 1 kg"><span>Kreatin Monohydrat 1 kg</span><code>/produkte/kreatin</code></button><button class="" data-page="Pre-Workout Apfel"><span>Pre-Workout Apfel</span><code>/produkte/pre-workout</code></button><button class="" data-page="Whey Protein Schoko"><span>Whey Protein Schoko</span><code>/produkte/whey</code></button><div class="grp">Admin</div><button class="" data-page="Übersicht"><span>Übersicht</span><code>/admin</code><em>Standard</em></button><button class="" data-page="Bestellungen"><span>Bestellungen</span><code>/admin/bestellungen</code><em>Standard</em></button><button class="" data-page="Produkte"><span>Produkte</span><code>/admin/produkte</code><em>Standard</em></button><div class="grp">Kauf & Rechtliches</div><button class="" data-page="Warenkorb"><span>Warenkorb</span><code>/warenkorb</code></button><button class="" data-page="Checkout (Aussehen)"><span>Checkout (Aussehen)</span><code>/checkout</code></button><button class="" data-page="Impressum"><span>Impressum</span><code>/impressum</code><em>🔒</em></button><button class="" data-page="Datenschutz"><span>Datenschutz</span><code>/datenschutz</code><em>🔒</em></button><button class="" data-page="AGB"><span>AGB</span><code>/agb</code><em>🔒</em></button></div>
+      </div>
       <button class="ovbtn" id="ovBtn" title="Alle Seiten auf einen Blick"><svg viewBox="0 0 16 16"><rect x="2" y="2" width="5" height="5" rx="1"/><rect x="9" y="2" width="5" height="5" rx="1"/><rect x="2" y="9" width="5" height="5" rx="1"/><rect x="9" y="9" width="5" height="5" rx="1"/></svg>Übersicht</button>
       <div class="viewseg" role="group" aria-label="Ansicht"><button class="vbtn2 on" data-view="preview"><span class="livedot"></span>Vorschau</button><button class="vbtn2" data-view="code" title="Code ansehen"><svg viewBox="0 0 16 16"><path d="M5.5 4.5 2 8l3.5 3.5M10.5 4.5 14 8l-3.5 3.5"/></svg>Code</button></div>
-
-      <div class="seg" id="screenSeg">
-        <button class="seg-btn" id="screenBtn" aria-haspopup="menu" aria-expanded="false">
-          <span id="screenLabel">Startseite</span>
-          <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg>
-        </button>
-        <div class="menu menu-screens" id="screenMenu" hidden role="menu"><div class="grp">Shop</div><button class="on" data-page="Startseite"><span>Startseite</span><code>/</code></button><button class="" data-page="Produktseite"><span>Produktseite</span><code>/produkte/ferrona-elektrolyt</code></button><button class="" data-page="Alle Produkte"><span>Alle Produkte</span><code>/produkte</code></button><button class="" data-page="Über uns"><span>Über uns</span><code>/ueber-uns</code></button><button class="" data-page="FAQ"><span>FAQ</span><code>/faq</code></button><div class="grp">Kauf</div><button class="" data-page="Warenkorb"><span>Warenkorb</span><code>/warenkorb</code></button><button class="" data-page="Checkout (Aussehen)"><span>Checkout (Aussehen)</span><code>/checkout</code></button></div>
-      </div>
 
       <div class="seg devices" role="group" aria-label="Gerät">
         <button class="seg-btn dev" data-device="phone" title="Handy 390×844" aria-label="Handy">
@@ -984,16 +1008,6 @@ svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.35;strok
         <button class="seg-btn dev on" data-device="desktop" title="Desktop" aria-label="Desktop">
           <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="1.8" y="2.8" width="12.4" height="8.2" rx="1.4"/><path d="M6 13.4h4M8 11v2.4"/></svg>
         </button>
-      </div>
-
-      <button class="icobtn" id="reloadBtn" title="Vorschau neu laden" aria-label="Neu laden">
-        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8a5 5 0 1 1-1.6-3.7M13.2 2.6v3.2h-3.2"/></svg>
-      </button>
-      <button class="icobtn nav" title="Vorherige Seite" aria-label="Vorherige Seite"><svg viewBox="0 0 16 16"><path d="M10 3.5 5.5 8 10 12.5"/></svg></button>
-      <button class="icobtn nav" title="Nächste Seite" aria-label="Nächste Seite"><svg viewBox="0 0 16 16"><path d="M6 3.5 10.5 8 6 12.5"/></svg></button>
-
-      <div class="seg addrseg" id="addrSeg">
-        <form class="addrwrap" onsubmit="return false"><input class="addr" id="addrInput" value="/" spellcheck="false" aria-label="Seitenpfad"><svg class="chev" viewBox="0 0 12 12"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></form>
       </div>
 
       <a class="icobtn" id="openTabBtn" href="#" title="In neuem Tab öffnen" aria-label="In neuem Tab öffnen">
@@ -1149,9 +1163,10 @@ svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.35;strok
         <button class="send" type="submit" aria-label="Senden"><svg viewBox="0 0 16 16"><path d="M2.2 7.6 13.4 2.6 8.6 13.6 7.4 9.2z"/></svg></button>
       </div>
       <div class="compose-row">
-        <label class="model-pick"><span>Modell</span><select aria-label="Modell"><option selected>Standard</option><option>Fable</option><option>Sonnet</option><option>GPT Astra</option></select></label>
+        <button class="plus" type="button" aria-label="Hinzufügen">+</button>
+        <div class="agents" role="group" aria-label="Agent"><button type="button" class="ag on" data-agent="developer" title="Bauen"><span class="av" data-agent="developer"><svg viewBox="0 0 16 16"><path d="M6 5 3 8l3 3M10 5l3 3-3 3" stroke="#fff" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="nm">Bauen</span></button><button type="button" class="ag" data-agent="manager" title="Manager"><span class="av" data-agent="manager"><svg viewBox="0 0 16 16"><path d="M8 2.5 13 5.3v5.4L8 13.5 3 10.7V5.3z" fill="#fff" fill-opacity=".9"/><circle cx="8" cy="8" r="1.8" fill="#17795b"/></svg></span><span class="nm">Manager</span></button><button type="button" class="ag" data-agent="marketing" title="Marketing"><span class="av" data-agent="marketing"><svg viewBox="0 0 16 16"><path d="M3 6.5h2.5L11 3.5v9L5.5 9.5H3z" fill="#fff"/><path d="M5.5 9.5 6.5 13h1.6" stroke="#fff" stroke-width="1.4" fill="none"/></svg></span><span class="nm">Marketing</span></button><button type="button" class="ag" data-agent="email" title="E-Mail"><span class="av" data-agent="email"><svg viewBox="0 0 16 16"><rect x="2.5" y="4" width="11" height="8" rx="1.4" fill="#fff"/><path d="m3 4.8 5 3.7 5-3.7" stroke="#c54a35" stroke-width="1.2" fill="none"/></svg></span><span class="nm">E-Mail</span></button><button type="button" class="ag" data-agent="support" title="Support"><span class="av" data-agent="support"><svg viewBox="0 0 16 16"><path d="M3.5 9V8a4.5 4.5 0 0 1 9 0v1" stroke="#fff" stroke-width="1.5" fill="none"/><rect x="2.5" y="8.5" width="2.6" height="4" rx="1.2" fill="#fff"/><rect x="10.9" y="8.5" width="2.6" height="4" rx="1.2" fill="#fff"/></svg></span><span class="nm">Support</span></button></div>
+        <label class="model-pick"><select aria-label="Modell"><option selected>Standard</option><option>Fable</option><option>Sonnet</option><option>GPT Astra</option></select></label>
       </div>
-      <p class="compose-hint cost-hint"><span class="coin"></span>ca. 8–15 Credits pro Nachricht · erst nach deinem Tippen</p>
     </form>
   </section>
 
@@ -1160,12 +1175,12 @@ svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.35;strok
   <section class="sheet sheet-screens" id="screenSheet" hidden aria-label="Seite wählen">
     <div class="sheet-grip"></div>
     <div class="sheet-title">Seite wählen</div>
-    <div class="menu menu-screens flat"><div class="grp">Shop</div><button class="on" data-page="Startseite"><span>Startseite</span><code>/</code></button><button class="" data-page="Produktseite"><span>Produktseite</span><code>/produkte/ferrona-elektrolyt</code></button><button class="" data-page="Alle Produkte"><span>Alle Produkte</span><code>/produkte</code></button><button class="" data-page="Über uns"><span>Über uns</span><code>/ueber-uns</code></button><button class="" data-page="FAQ"><span>FAQ</span><code>/faq</code></button><div class="grp">Kauf</div><button class="" data-page="Warenkorb"><span>Warenkorb</span><code>/warenkorb</code></button><button class="" data-page="Checkout (Aussehen)"><span>Checkout (Aussehen)</span><code>/checkout</code></button></div>
+    <div class="menu menu-screens flat"><div class="grp">Zuletzt besucht</div><button class="on" data-page="Startseite"><span>Startseite</span><code>/</code></button><button class="" data-page="Ferrona Elektrolyt"><span>Ferrona Elektrolyt</span><code>/produkte/ferrona-elektrolyt</code></button><button class="" data-page="Über uns"><span>Über uns</span><code>/ueber-uns</code></button><div class="grp">Shop</div><button class="" data-page="Startseite"><span>Startseite</span><code>/</code></button><button class="" data-page="Alle Produkte"><span>Alle Produkte</span><code>/produkte</code></button><button class="" data-page="Über uns"><span>Über uns</span><code>/ueber-uns</code></button><button class="" data-page="FAQ"><span>FAQ</span><code>/faq</code></button><button class="" data-page="Blog"><span>Blog</span><code>/blog</code></button><div class="grp">Produktseiten</div><button class="" data-page="Ferrona Elektrolyt"><span>Ferrona Elektrolyt</span><code>/produkte/ferrona-elektrolyt</code></button><button class="" data-page="Kreatin Monohydrat 1 kg"><span>Kreatin Monohydrat 1 kg</span><code>/produkte/kreatin</code></button><button class="" data-page="Pre-Workout Apfel"><span>Pre-Workout Apfel</span><code>/produkte/pre-workout</code></button><button class="" data-page="Whey Protein Schoko"><span>Whey Protein Schoko</span><code>/produkte/whey</code></button><div class="grp">Admin</div><button class="" data-page="Übersicht"><span>Übersicht</span><code>/admin</code><em>Standard</em></button><button class="" data-page="Bestellungen"><span>Bestellungen</span><code>/admin/bestellungen</code><em>Standard</em></button><button class="" data-page="Produkte"><span>Produkte</span><code>/admin/produkte</code><em>Standard</em></button><div class="grp">Kauf & Rechtliches</div><button class="" data-page="Warenkorb"><span>Warenkorb</span><code>/warenkorb</code></button><button class="" data-page="Checkout (Aussehen)"><span>Checkout (Aussehen)</span><code>/checkout</code></button><button class="" data-page="Impressum"><span>Impressum</span><code>/impressum</code><em>🔒</em></button><button class="" data-page="Datenschutz"><span>Datenschutz</span><code>/datenschutz</code><em>🔒</em></button><button class="" data-page="AGB"><span>AGB</span><code>/agb</code><em>🔒</em></button></div>
   </section>
 </div>
 <script>const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 function pop(btn,menu){btn.addEventListener('click',e=>{e.stopPropagation();const o=menu.hidden;$$('.menu').forEach(m=>{if(!m.classList.contains('flat'))m.hidden=true});menu.hidden=!o;});}
-pop($('#brandBtn'),$('#brandMenu'));pop($('#screenBtn'),$('#screenMenu'));pop($('#changesBtn'),$('#changesPop'));pop($('#publishBtn'),$('#publishPop'));
+pop($('#brandBtn'),$('#brandMenu'));pop($('#addrBtn'),$('#screenMenu'));pop($('#changesBtn'),$('#changesPop'));pop($('#publishBtn'),$('#publishPop'));
 document.addEventListener('click',e=>{if(!e.target.closest('.menu'))$$('.menu').forEach(m=>{if(!m.classList.contains('flat'))m.hidden=true});});
 $$('[data-close]').forEach(b=>b.onclick=()=>$('#publishPop').hidden=true);
 $$('.tab').forEach(t=>t.onclick=()=>{$$('.tab').forEach(x=>x.classList.toggle('on',x===t));const id={chat:'paneChat',history:'paneHistory',bookmarks:'paneBookmarks',activity:'paneActivity'}[t.dataset.tab];$$('.pane').forEach(p=>{p.hidden=p.id!==id;p.classList.toggle('on',p.id===id)});});
@@ -1173,7 +1188,7 @@ $$('.dev').forEach(d=>d.onclick=()=>{$$('.dev').forEach(x=>x.classList.toggle('o
 $$('.mbtn').forEach(b=>b.onclick=()=>$$('.mbtn').forEach(x=>x.classList.toggle('on',x===b)));
 $('.info').onclick=e=>{e.stopPropagation();$('#tip').classList.toggle('off')};
 $$('.tool').forEach(t=>t.onclick=()=>{$$('.tool').forEach(x=>x.classList.toggle('on',x===t));$('#toolActions').hidden=t.dataset.tool!=='select'});
-$$('[data-page]').forEach(b=>b.onclick=()=>{$$('[data-page]').forEach(x=>x.classList.toggle('on',x.dataset.page===b.dataset.page));$('#screenLabel').textContent=b.dataset.page;$('#addrInput').value=b.querySelector('code').textContent;$('#screenMenu').hidden=true;$('#screenSheet').hidden=true;$('#screenBackdrop').hidden=true;});
+$$('[data-page]').forEach(b=>b.onclick=()=>{$$('[data-page]').forEach(x=>x.classList.toggle('on',x.dataset.page===b.dataset.page));$('#addrInput').textContent=b.querySelector('code').textContent;$('#screenMenu').hidden=true;$('#screenSheet').hidden=true;$('#screenBackdrop').hidden=true;});
 $$('.mtab').forEach(t=>t.onclick=()=>{$$('.mtab').forEach(x=>x.classList.toggle('on',x===t));$('#chatMobile').hidden=t.dataset.mtab!=='chat';$('#historyMobile').hidden=t.dataset.mtab!=='history';});
 $$('.mob').forEach(m=>m.onclick=()=>{const k=m.dataset.m;if(k==='reload')return;if(k==='pages'){$('#screenSheet').hidden=false;$('#screenBackdrop').hidden=false;return;}$$('.mob').forEach(x=>x.classList.toggle('on',x===m));const c=k==='chat';$('#sheet').hidden=!c;$('#sheetBackdrop').hidden=!c;});
 $('#screenBackdrop').onclick=()=>{$('#screenSheet').hidden=true;$('#screenBackdrop').hidden=true};
@@ -1185,4 +1200,8 @@ $('#ovBtn').onclick=()=>view($('#overview').hidden?'overview':'preview');
 $$('.ovcard .edit').forEach(b=>b.onclick=()=>view('preview'));
 $$('.f').forEach(f=>f.onclick=()=>{if(f.classList.contains('lock'))return;$$('.f').forEach(x=>x.classList.toggle('on',x===f))});
 if(location.hash==='#overview')view('overview');if(location.hash==='#code')view('code');if(location.hash==='#share')$('#sharePop').hidden=false;
+
+if(location.hash==='#pages')$('#screenMenu').hidden=false;
+
+$$('.ag').forEach(a=>a.onclick=()=>$$('.ag').forEach(x=>x.classList.toggle('on',x===a)));
 </script></body></html>
