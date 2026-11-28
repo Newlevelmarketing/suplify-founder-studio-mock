@@ -896,6 +896,51 @@ svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.35;strok
 @media (max-width:1600px){.addrbtn{min-width:200px}#changesBtn{font-size:0;gap:0}#changesBtn svg{width:15px;height:15px}#changesBtn .badge{font-size:11px;margin-left:4px}}
 .addrmenu button span{color:#e8e8e6}
 @media (max-width:1600px){.addrbtn{min-width:170px}.topbar{padding-right:14px}}
+
+.addrpill{display:flex;align-items:center;height:32px;min-width:260px;border-radius:999px;background:#1b1c1c;border:1px solid rgba(255,255,255,.08)}
+.addrpill .rl{all:unset;width:34px;height:32px;display:grid;place-items:center;color:#cfd2d0;cursor:pointer}.addrpill .rl svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.5}
+.addrpill .addrbtn{flex:1;min-width:0!important;height:32px;border:0;background:transparent;border-radius:0 999px 999px 0;padding:0 12px 0 0}
+.addrpill .addrbtn span{flex:1;text-align:center;font-size:13px;color:#f1f1ef;font-weight:500}
+.viewseg{gap:1px;background:var(--panel-2);border:1px solid var(--line);border-radius:9px;padding:2px}
+.viewseg .vbtn2{height:24px;padding:0 10px;border-radius:6px;color:var(--muted);font-size:11.5px;font-weight:500;border:0;background:transparent}
+.viewseg .vbtn2:hover{color:var(--text)}
+.viewseg .vbtn2.on{background:#1d2a24;color:var(--green-hi);box-shadow:inset 0 0 0 1px rgba(0,173,80,.25)}
+.viewseg .vbtn2 .livedot{display:none}
+
+.pathseg{display:block!important}.pathwrap{display:flex;align-items:center;height:30px;width:220px;padding:0 10px;border-radius:9px;background:var(--panel-2);border:1px solid var(--line)}
+.pathin{flex:1;min-width:0;background:transparent;border:0;outline:0;color:var(--text);font:12px ui-monospace,Menlo,monospace}
+.pathwrap .chev{width:10px;height:10px;fill:none;stroke:var(--muted);stroke-width:1.4}
+#openTabBtn{display:inline-grid!important}
+@media (max-width:1600px){.pathwrap{width:150px}.addrpill{min-width:200px}}
+@media (max-width:1600px){.pathwrap{width:110px}.addrpill{min-width:170px}.ovbtn{padding:0 8px}}
+@media (max-width:1600px){.topbar{gap:4px}.pathwrap{width:80px}.addrpill{min-width:150px}.modewrap .info{display:none}.mbtn,.viewseg .vbtn2{padding:0 8px}}
+
+#changesBtn{font-size:0!important;gap:0}#changesBtn svg{width:15px;height:15px}#changesBtn .badge{font-size:11px;margin-left:5px}
+.pathseg{display:none!important}
+@media (max-width:1600px){.addrpill{min-width:190px}}
+
+.hrow{background:var(--panel-2,#161818);border:1px solid var(--line,rgba(255,255,255,.08));border-radius:12px;padding:12px 12px 10px;margin:0 0 10px}
+.htop{display:flex;gap:8px;align-items:flex-start}.htop .t{flex:1;font-size:13.5px;color:var(--text,#eee);line-height:1.4}
+.bm{all:unset;cursor:pointer;color:#8b8f8c;font-size:16px;line-height:1}.bm.on{color:#f5b83d}
+.hrow .m{display:flex;gap:8px;align-items:center;margin-top:6px;font-size:12px;color:#8b8f8c}.hrow .badge{font-size:11px}
+.mdl2{font-size:11px;color:#bfc3c0;border:1px solid rgba(255,255,255,.12);border-radius:6px;padding:0 6px}
+.hact{display:flex;gap:8px;margin-top:10px}.hact button{all:unset;cursor:pointer;font-size:12px;padding:5px 10px;border-radius:8px;border:1px solid rgba(255,255,255,.12);color:#dfe2e0}
+.hact .back{color:var(--green-hi,#3ddc84);border-color:rgba(0,173,80,.35);background:rgba(0,173,80,.08)}
+.hdet{margin-top:10px;padding-top:10px;border-top:1px solid rgba(255,255,255,.08);font-size:12.5px;color:#cfd2d0}
+.hdet .dl{font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;color:#8b8f8c;margin:8px 0 4px}.hdet p{margin:0}
+.chg{margin:6px 0;padding:8px;border-radius:8px;background:rgba(255,255,255,.03)}.chg b{display:block;font-weight:500;color:#eee;margin-bottom:4px}
+.ba{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.was{color:#e08a8a;text-decoration:line-through}.now{color:#8fe0b0}.arr{color:#777}
+.bmempty{color:#8b8f8c;font-size:13px;padding:14px}
+
+.addrmenu{width:380px;padding:10px;display:flex;flex-direction:column;gap:10px}
+.pgrp{background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.06);border-radius:12px;padding:6px}
+.addrmenu .grp{display:flex;align-items:center;gap:8px;margin:4px 8px 6px;font-size:12px;letter-spacing:0;text-transform:none;color:#fff;font-weight:600}
+.addrmenu .gi{font-size:14px}
+.addrmenu button{padding:6px 10px;margin:0;gap:10px;width:calc(100% - 20px)}
+.addrmenu button .pn{font-size:13.5px;color:#eceeed}
+.addrmenu button code{margin-left:auto;font-size:11px;color:#6f7370}
+.addrmenu button em{margin-left:8px}
+.addrmenu button.on{background:#1d2a24}.addrmenu button.on .pn{color:var(--green-hi,#3ddc84)}
 </style></head><body><div class="app" id="app">
 
   <!-- LEFT: Shop-Name, Credits, Chat, Eingabe -->
@@ -951,10 +996,25 @@ svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.35;strok
 </div></div></div>
       <div class="pane" id="paneHistory" hidden>
         <div class="hist-search"><input type="search" placeholder="Anfragen durchsuchen…"></div>
-        <div class="hist"><button class="row"><span class="t">Mach die Hero-Überschrift kürzer und den Button grün</span><span class="m"><span>Heute, 14:12</span><span class="badge">12 Credits</span></span></button><button class="row"><span class="t">Erstelle eine neue Seite „Über uns“</span><span class="m"><span>Heute, 14:14</span><span class="badge">läuft</span></span></button><button class="row"><span class="t">Stell die Zahlung auf nur PayPal um</span><span class="m"><span>Heute, 14:15</span><span class="badge">0 Credits</span></span></button><button class="row"><span class="t">Neue Bilder für Ferrona Elektrolyt</span><span class="m"><span>Gestern, 18:03</span><span class="badge">14 Credits</span></span></button><button class="row"><span class="t">Preis Kreatin Monohydrat auf 24,90 €</span><span class="m"><span>25. Nov</span><span class="badge">8 Credits</span></span></button></div>
+        <div class="hist"><div class="hrow" data-id="h1"><div class="htop"><span class="t">Mach die Hero-Überschrift kürzer und den Button grün</span><button class="bm" title="Lesezeichen" aria-label="Lesezeichen">☆</button></div>
+<div class="m"><span>Heute, 14:12</span><span class="badge">12 Credits</span><span class=mdl2>Standard</span></div>
+<div class="hact"><button class="more">Mehr Details ⌄</button><button class="back">↶ Zu dieser Version zurück</button></div>
+<div class="hdet" hidden><div class="dl">Deine Anfrage</div><p class="q">„Mach die Hero-Überschrift kürzer und den Button grün“</p><div class="dl">Antwort</div><p>Erledigt. Die Überschrift heißt jetzt „Kreatin für Schnellkraft.“ und der Button „Jetzt kaufen“ ist grün.</p><div class=dl>Geändert</div><div class="chg"><b>Startseite · Hero-Überschrift</b><div class="ba"><span class="was">„Kreatin-Monohydrat für Schnellkraft und Kraft.“</span><span class="arr">→</span><span class="now">„Kreatin für Schnellkraft.“</span></div></div><div class="chg"><b>Startseite · Button-Farbe</b><div class="ba"><span class="was">Schwarz</span><span class="arr">→</span><span class="now">Grün (#1b7356)</span></div></div></div></div><div class="hrow" data-id="h2"><div class="htop"><span class="t">Erstelle eine neue Seite „Über uns“</span><button class="bm" title="Lesezeichen" aria-label="Lesezeichen">☆</button></div>
+<div class="m"><span>Heute, 14:14</span><span class="badge">läuft</span><span class=mdl2>Standard</span></div>
+<div class="hact"><button class="more">Mehr Details ⌄</button></div>
+<div class="hdet" hidden><div class="dl">Deine Anfrage</div><p class="q">„Erstelle eine neue Seite „Über uns““</p><div class="dl">Antwort</div><p>Arbeitet gerade…</p></div></div><div class="hrow" data-id="h3"><div class="htop"><span class="t">Stell die Zahlung auf nur PayPal um</span><button class="bm" title="Lesezeichen" aria-label="Lesezeichen">☆</button></div>
+<div class="m"><span>Heute, 14:15</span><span class="badge">0 Credits</span></div>
+<div class="hact"><button class="more">Mehr Details ⌄</button></div>
+<div class="hdet" hidden><div class="dl">Deine Anfrage</div><p class="q">„Stell die Zahlung auf nur PayPal um“</p><div class="dl">Antwort</div><p>Abrechnung und Zahlung sind für alle Shops gleich und können hier nicht geändert werden.</p></div></div><div class="hrow" data-id="h4"><div class="htop"><span class="t">Neue Bilder für Ferrona Elektrolyt</span><button class="bm" title="Lesezeichen" aria-label="Lesezeichen">☆</button></div>
+<div class="m"><span>Gestern, 18:03</span><span class="badge">14 Credits</span><span class=mdl2>Fable</span></div>
+<div class="hact"><button class="more">Mehr Details ⌄</button><button class="back">↶ Zu dieser Version zurück</button></div>
+<div class="hdet" hidden><div class="dl">Deine Anfrage</div><p class="q">„Neue Bilder für Ferrona Elektrolyt“</p><div class="dl">Antwort</div><p>Zwei neue Produktbilder mit echtem Hintergrund.</p><div class=dl>Geändert</div><div class="chg"><b>Produktseite · Bild 1</b><div class="ba"><span class="was">Packshot auf Grau</span><span class="arr">→</span><span class="now">Lifestyle-Foto im Gym</span></div></div><div class="chg"><b>Produktseite · Bild 2</b><div class="ba"><span class="was">Packshot auf Grau</span><span class="arr">→</span><span class="now">Dose auf Steinplatte</span></div></div></div></div><div class="hrow" data-id="h5"><div class="htop"><span class="t">Preis Kreatin Monohydrat auf 24,90 €</span><button class="bm" title="Lesezeichen" aria-label="Lesezeichen">☆</button></div>
+<div class="m"><span>25. Nov</span><span class="badge">8 Credits</span><span class=mdl2>Sonnet</span></div>
+<div class="hact"><button class="more">Mehr Details ⌄</button><button class="back">↶ Zu dieser Version zurück</button></div>
+<div class="hdet" hidden><div class="dl">Deine Anfrage</div><p class="q">„Preis Kreatin Monohydrat auf 24,90 €“</p><div class="dl">Antwort</div><p>Preis geändert. Gilt ab sofort im Shop.</p><div class=dl>Geändert</div><div class="chg"><b>Produkt · Preis</b><div class="ba"><span class="was">29,90 €</span><span class="arr">→</span><span class="now">24,90 €</span></div></div></div></div></div>
       </div>
       <div class="pane" id="paneBookmarks" hidden>
-        <div class="hist"><div class="hist-empty">Noch keine Lesezeichen. Tippe bei einer Antwort auf ☆, um sie hier zu sammeln.</div></div>
+        <div class="hist" id="bookmarks"><p class="bmempty" id="bmEmpty">Noch keine Lesezeichen. Tipp auf ☆ bei einer Anfrage im Verlauf.</p><div id="bmList"></div></div>
       </div>
       <div class="pane" id="paneActivity" hidden>
         <div class="feed">
@@ -988,15 +1048,11 @@ svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.35;strok
   <!-- RIGHT: Leiste oben + Vorschau -->
   <main class="stage">
     <div class="topbar">
-      <button class="icobtn" id="reloadBtn" title="Vorschau neu laden" aria-label="Neu laden">
-        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8a5 5 0 1 1-1.6-3.7M13.2 2.6v3.2h-3.2"/></svg>
-      </button>
-      <div class="seg addrseg2" id="addrSeg">
-        <button class="addrbtn" id="addrBtn" aria-haspopup="menu"><code id="addrInput">/</code><svg class="chev" viewBox="0 0 12 12"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button>
-        <div class="menu addrmenu" id="screenMenu" hidden role="menu"><div class="grp">Zuletzt besucht</div><button class="on" data-page="Startseite"><span>Startseite</span><code>/</code></button><button class="" data-page="Ferrona Elektrolyt"><span>Ferrona Elektrolyt</span><code>/produkte/ferrona-elektrolyt</code></button><button class="" data-page="Über uns"><span>Über uns</span><code>/ueber-uns</code></button><div class="grp">Shop</div><button class="" data-page="Startseite"><span>Startseite</span><code>/</code></button><button class="" data-page="Alle Produkte"><span>Alle Produkte</span><code>/produkte</code></button><button class="" data-page="Über uns"><span>Über uns</span><code>/ueber-uns</code></button><button class="" data-page="FAQ"><span>FAQ</span><code>/faq</code></button><button class="" data-page="Blog"><span>Blog</span><code>/blog</code></button><div class="grp">Produktseiten</div><button class="" data-page="Ferrona Elektrolyt"><span>Ferrona Elektrolyt</span><code>/produkte/ferrona-elektrolyt</code></button><button class="" data-page="Kreatin Monohydrat 1 kg"><span>Kreatin Monohydrat 1 kg</span><code>/produkte/kreatin</code></button><button class="" data-page="Pre-Workout Apfel"><span>Pre-Workout Apfel</span><code>/produkte/pre-workout</code></button><button class="" data-page="Whey Protein Schoko"><span>Whey Protein Schoko</span><code>/produkte/whey</code></button><div class="grp">Admin</div><button class="" data-page="Übersicht"><span>Übersicht</span><code>/admin</code><em>Standard</em></button><button class="" data-page="Bestellungen"><span>Bestellungen</span><code>/admin/bestellungen</code><em>Standard</em></button><button class="" data-page="Produkte"><span>Produkte</span><code>/admin/produkte</code><em>Standard</em></button><div class="grp">Kauf & Rechtliches</div><button class="" data-page="Warenkorb"><span>Warenkorb</span><code>/warenkorb</code></button><button class="" data-page="Checkout (Aussehen)"><span>Checkout (Aussehen)</span><code>/checkout</code></button><button class="" data-page="Impressum"><span>Impressum</span><code>/impressum</code><em>🔒</em></button><button class="" data-page="Datenschutz"><span>Datenschutz</span><code>/datenschutz</code><em>🔒</em></button><button class="" data-page="AGB"><span>AGB</span><code>/agb</code><em>🔒</em></button></div>
-      </div>
-      <button class="ovbtn" id="ovBtn" title="Alle Seiten auf einen Blick"><svg viewBox="0 0 16 16"><rect x="2" y="2" width="5" height="5" rx="1"/><rect x="9" y="2" width="5" height="5" rx="1"/><rect x="2" y="9" width="5" height="5" rx="1"/><rect x="9" y="9" width="5" height="5" rx="1"/></svg>Übersicht</button>
       <div class="viewseg" role="group" aria-label="Ansicht"><button class="vbtn2 on" data-view="preview"><span class="livedot"></span>Vorschau</button><button class="vbtn2" data-view="code" title="Code ansehen"><svg viewBox="0 0 16 16"><path d="M5.5 4.5 2 8l3.5 3.5M10.5 4.5 14 8l-3.5 3.5"/></svg>Code</button></div>
+      <button class="ovbtn" id="ovBtn" title="Alle Seiten auf einen Blick"><svg viewBox="0 0 16 16"><rect x="2" y="2" width="5" height="5" rx="1"/><rect x="9" y="2" width="5" height="5" rx="1"/><rect x="2" y="9" width="5" height="5" rx="1"/><rect x="9" y="9" width="5" height="5" rx="1"/></svg>Übersicht</button>
+      
+      
+      
 
       <div class="seg devices" role="group" aria-label="Gerät">
         <button class="seg-btn dev" data-device="phone" title="Handy 390×844" aria-label="Handy">
@@ -1009,7 +1065,12 @@ svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.35;strok
           <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="1.8" y="2.8" width="12.4" height="8.2" rx="1.4"/><path d="M6 13.4h4M8 11v2.4"/></svg>
         </button>
       </div>
+      <div class="seg addrseg2" id="addrSeg">
+        <div class="addrpill"><button class="rl" id="reloadBtn" title="Vorschau neu laden" aria-label="Neu laden"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8a5 5 0 1 1-1.6-3.7M13.2 2.6v3.2h-3.2"/></svg></button><button class="addrbtn" id="addrBtn" aria-haspopup="menu"><span id="addrInput">Startseite</span><svg class="chev" viewBox="0 0 12 12"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button></div>
+        <div class="menu addrmenu" id="screenMenu" hidden role="menu"><div class="pgrp"><div class="grp"><span class="gi">🕘</span>Zuletzt besucht</div><button class="on" data-page="Startseite"><span class="pn">Startseite</span><code>/</code></button><button class="" data-page="Ferrona Elektrolyt"><span class="pn">Ferrona Elektrolyt</span><code>/produkte/ferrona-elektrolyt</code></button><button class="" data-page="Über uns"><span class="pn">Über uns</span><code>/ueber-uns</code></button></div><div class="pgrp"><div class="grp"><span class="gi">🛍️</span>Shop</div><button class="" data-page="Startseite"><span class="pn">Startseite</span><code>/</code></button><button class="" data-page="Alle Produkte"><span class="pn">Alle Produkte</span><code>/produkte</code></button><button class="" data-page="Über uns"><span class="pn">Über uns</span><code>/ueber-uns</code></button><button class="" data-page="FAQ"><span class="pn">FAQ</span><code>/faq</code></button><button class="" data-page="Blog"><span class="pn">Blog</span><code>/blog</code></button></div><div class="pgrp"><div class="grp"><span class="gi">📦</span>Produktseiten</div><button class="" data-page="Ferrona Elektrolyt"><span class="pn">Ferrona Elektrolyt</span><code>/produkte/ferrona-elektrolyt</code></button><button class="" data-page="Kreatin Monohydrat 1 kg"><span class="pn">Kreatin Monohydrat 1 kg</span><code>/produkte/kreatin</code></button><button class="" data-page="Pre-Workout Apfel"><span class="pn">Pre-Workout Apfel</span><code>/produkte/pre-workout</code></button><button class="" data-page="Whey Protein Schoko"><span class="pn">Whey Protein Schoko</span><code>/produkte/whey</code></button></div><div class="pgrp"><div class="grp"><span class="gi">⚙️</span>Admin</div><button class="" data-page="Übersicht"><span class="pn">Übersicht</span><code>/admin</code><em>Standard</em></button><button class="" data-page="Bestellungen"><span class="pn">Bestellungen</span><code>/admin/bestellungen</code><em>Standard</em></button><button class="" data-page="Produkte"><span class="pn">Produkte</span><code>/admin/produkte</code><em>Standard</em></button></div><div class="pgrp"><div class="grp"><span class="gi">🧾</span>Kauf & Rechtliches</div><button class="" data-page="Warenkorb"><span class="pn">Warenkorb</span><code>/warenkorb</code></button><button class="" data-page="Checkout (Aussehen)"><span class="pn">Checkout (Aussehen)</span><code>/checkout</code></button><button class="" data-page="Impressum"><span class="pn">Impressum</span><code>/impressum</code><em>🔒</em></button><button class="" data-page="Datenschutz"><span class="pn">Datenschutz</span><code>/datenschutz</code><em>🔒</em></button><button class="" data-page="AGB"><span class="pn">AGB</span><code>/agb</code><em>🔒</em></button></div></div>
+      </div>
 
+      
       <a class="icobtn" id="openTabBtn" href="#" title="In neuem Tab öffnen" aria-label="In neuem Tab öffnen">
         <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6.5 3H3.5v9.5H13V9.5M9 3h4v4M13 3 7.5 8.5"/></svg>
       </a>
@@ -1155,7 +1216,22 @@ svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.35;strok
   <div class="status refused"><span class="dot"></span><span>Nicht möglich</span><span class="spacer"></span></div>
   <div class="calm">Abrechnung und Zahlung sind für alle Shops gleich und können hier nicht geändert werden. <b>0 Credits.</b></div>
 </div></div>
-    <div class="mhistory" id="historyMobile" hidden><button class="row"><span class="t">Mach die Hero-Überschrift kürzer und den Button grün</span><span class="m"><span>Heute, 14:12</span><span class="badge">12 Credits</span></span></button><button class="row"><span class="t">Erstelle eine neue Seite „Über uns“</span><span class="m"><span>Heute, 14:14</span><span class="badge">läuft</span></span></button><button class="row"><span class="t">Stell die Zahlung auf nur PayPal um</span><span class="m"><span>Heute, 14:15</span><span class="badge">0 Credits</span></span></button><button class="row"><span class="t">Neue Bilder für Ferrona Elektrolyt</span><span class="m"><span>Gestern, 18:03</span><span class="badge">14 Credits</span></span></button><button class="row"><span class="t">Preis Kreatin Monohydrat auf 24,90 €</span><span class="m"><span>25. Nov</span><span class="badge">8 Credits</span></span></button></div>
+    <div class="mhistory" id="historyMobile" hidden><div class="hrow" data-id="h1"><div class="htop"><span class="t">Mach die Hero-Überschrift kürzer und den Button grün</span><button class="bm" title="Lesezeichen" aria-label="Lesezeichen">☆</button></div>
+<div class="m"><span>Heute, 14:12</span><span class="badge">12 Credits</span><span class=mdl2>Standard</span></div>
+<div class="hact"><button class="more">Mehr Details ⌄</button><button class="back">↶ Zu dieser Version zurück</button></div>
+<div class="hdet" hidden><div class="dl">Deine Anfrage</div><p class="q">„Mach die Hero-Überschrift kürzer und den Button grün“</p><div class="dl">Antwort</div><p>Erledigt. Die Überschrift heißt jetzt „Kreatin für Schnellkraft.“ und der Button „Jetzt kaufen“ ist grün.</p><div class=dl>Geändert</div><div class="chg"><b>Startseite · Hero-Überschrift</b><div class="ba"><span class="was">„Kreatin-Monohydrat für Schnellkraft und Kraft.“</span><span class="arr">→</span><span class="now">„Kreatin für Schnellkraft.“</span></div></div><div class="chg"><b>Startseite · Button-Farbe</b><div class="ba"><span class="was">Schwarz</span><span class="arr">→</span><span class="now">Grün (#1b7356)</span></div></div></div></div><div class="hrow" data-id="h2"><div class="htop"><span class="t">Erstelle eine neue Seite „Über uns“</span><button class="bm" title="Lesezeichen" aria-label="Lesezeichen">☆</button></div>
+<div class="m"><span>Heute, 14:14</span><span class="badge">läuft</span><span class=mdl2>Standard</span></div>
+<div class="hact"><button class="more">Mehr Details ⌄</button></div>
+<div class="hdet" hidden><div class="dl">Deine Anfrage</div><p class="q">„Erstelle eine neue Seite „Über uns““</p><div class="dl">Antwort</div><p>Arbeitet gerade…</p></div></div><div class="hrow" data-id="h3"><div class="htop"><span class="t">Stell die Zahlung auf nur PayPal um</span><button class="bm" title="Lesezeichen" aria-label="Lesezeichen">☆</button></div>
+<div class="m"><span>Heute, 14:15</span><span class="badge">0 Credits</span></div>
+<div class="hact"><button class="more">Mehr Details ⌄</button></div>
+<div class="hdet" hidden><div class="dl">Deine Anfrage</div><p class="q">„Stell die Zahlung auf nur PayPal um“</p><div class="dl">Antwort</div><p>Abrechnung und Zahlung sind für alle Shops gleich und können hier nicht geändert werden.</p></div></div><div class="hrow" data-id="h4"><div class="htop"><span class="t">Neue Bilder für Ferrona Elektrolyt</span><button class="bm" title="Lesezeichen" aria-label="Lesezeichen">☆</button></div>
+<div class="m"><span>Gestern, 18:03</span><span class="badge">14 Credits</span><span class=mdl2>Fable</span></div>
+<div class="hact"><button class="more">Mehr Details ⌄</button><button class="back">↶ Zu dieser Version zurück</button></div>
+<div class="hdet" hidden><div class="dl">Deine Anfrage</div><p class="q">„Neue Bilder für Ferrona Elektrolyt“</p><div class="dl">Antwort</div><p>Zwei neue Produktbilder mit echtem Hintergrund.</p><div class=dl>Geändert</div><div class="chg"><b>Produktseite · Bild 1</b><div class="ba"><span class="was">Packshot auf Grau</span><span class="arr">→</span><span class="now">Lifestyle-Foto im Gym</span></div></div><div class="chg"><b>Produktseite · Bild 2</b><div class="ba"><span class="was">Packshot auf Grau</span><span class="arr">→</span><span class="now">Dose auf Steinplatte</span></div></div></div></div><div class="hrow" data-id="h5"><div class="htop"><span class="t">Preis Kreatin Monohydrat auf 24,90 €</span><button class="bm" title="Lesezeichen" aria-label="Lesezeichen">☆</button></div>
+<div class="m"><span>25. Nov</span><span class="badge">8 Credits</span><span class=mdl2>Sonnet</span></div>
+<div class="hact"><button class="more">Mehr Details ⌄</button><button class="back">↶ Zu dieser Version zurück</button></div>
+<div class="hdet" hidden><div class="dl">Deine Anfrage</div><p class="q">„Preis Kreatin Monohydrat auf 24,90 €“</p><div class="dl">Antwort</div><p>Preis geändert. Gilt ab sofort im Shop.</p><div class=dl>Geändert</div><div class="chg"><b>Produkt · Preis</b><div class="ba"><span class="was">29,90 €</span><span class="arr">→</span><span class="now">24,90 €</span></div></div></div></div></div>
     <form class="compose" autocomplete="off" onsubmit="return false">
       <div class="compose-box">
         <button class="clip" type="button" aria-label="Foto oder Datei anhängen"><svg viewBox="0 0 16 16"><path d="M10.8 5.2 6.1 9.9a1.6 1.6 0 0 0 2.3 2.3l4.9-4.9a3.2 3.2 0 0 0-4.5-4.5L3.6 8a4.8 4.8 0 0 0 6.8 6.8l4-4"/></svg></button>
@@ -1175,7 +1251,7 @@ svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.35;strok
   <section class="sheet sheet-screens" id="screenSheet" hidden aria-label="Seite wählen">
     <div class="sheet-grip"></div>
     <div class="sheet-title">Seite wählen</div>
-    <div class="menu menu-screens flat"><div class="grp">Zuletzt besucht</div><button class="on" data-page="Startseite"><span>Startseite</span><code>/</code></button><button class="" data-page="Ferrona Elektrolyt"><span>Ferrona Elektrolyt</span><code>/produkte/ferrona-elektrolyt</code></button><button class="" data-page="Über uns"><span>Über uns</span><code>/ueber-uns</code></button><div class="grp">Shop</div><button class="" data-page="Startseite"><span>Startseite</span><code>/</code></button><button class="" data-page="Alle Produkte"><span>Alle Produkte</span><code>/produkte</code></button><button class="" data-page="Über uns"><span>Über uns</span><code>/ueber-uns</code></button><button class="" data-page="FAQ"><span>FAQ</span><code>/faq</code></button><button class="" data-page="Blog"><span>Blog</span><code>/blog</code></button><div class="grp">Produktseiten</div><button class="" data-page="Ferrona Elektrolyt"><span>Ferrona Elektrolyt</span><code>/produkte/ferrona-elektrolyt</code></button><button class="" data-page="Kreatin Monohydrat 1 kg"><span>Kreatin Monohydrat 1 kg</span><code>/produkte/kreatin</code></button><button class="" data-page="Pre-Workout Apfel"><span>Pre-Workout Apfel</span><code>/produkte/pre-workout</code></button><button class="" data-page="Whey Protein Schoko"><span>Whey Protein Schoko</span><code>/produkte/whey</code></button><div class="grp">Admin</div><button class="" data-page="Übersicht"><span>Übersicht</span><code>/admin</code><em>Standard</em></button><button class="" data-page="Bestellungen"><span>Bestellungen</span><code>/admin/bestellungen</code><em>Standard</em></button><button class="" data-page="Produkte"><span>Produkte</span><code>/admin/produkte</code><em>Standard</em></button><div class="grp">Kauf & Rechtliches</div><button class="" data-page="Warenkorb"><span>Warenkorb</span><code>/warenkorb</code></button><button class="" data-page="Checkout (Aussehen)"><span>Checkout (Aussehen)</span><code>/checkout</code></button><button class="" data-page="Impressum"><span>Impressum</span><code>/impressum</code><em>🔒</em></button><button class="" data-page="Datenschutz"><span>Datenschutz</span><code>/datenschutz</code><em>🔒</em></button><button class="" data-page="AGB"><span>AGB</span><code>/agb</code><em>🔒</em></button></div>
+    <div class="menu menu-screens flat"><div class="pgrp"><div class="grp"><span class="gi">🕘</span>Zuletzt besucht</div><button class="on" data-page="Startseite"><span class="pn">Startseite</span><code>/</code></button><button class="" data-page="Ferrona Elektrolyt"><span class="pn">Ferrona Elektrolyt</span><code>/produkte/ferrona-elektrolyt</code></button><button class="" data-page="Über uns"><span class="pn">Über uns</span><code>/ueber-uns</code></button></div><div class="pgrp"><div class="grp"><span class="gi">🛍️</span>Shop</div><button class="" data-page="Startseite"><span class="pn">Startseite</span><code>/</code></button><button class="" data-page="Alle Produkte"><span class="pn">Alle Produkte</span><code>/produkte</code></button><button class="" data-page="Über uns"><span class="pn">Über uns</span><code>/ueber-uns</code></button><button class="" data-page="FAQ"><span class="pn">FAQ</span><code>/faq</code></button><button class="" data-page="Blog"><span class="pn">Blog</span><code>/blog</code></button></div><div class="pgrp"><div class="grp"><span class="gi">📦</span>Produktseiten</div><button class="" data-page="Ferrona Elektrolyt"><span class="pn">Ferrona Elektrolyt</span><code>/produkte/ferrona-elektrolyt</code></button><button class="" data-page="Kreatin Monohydrat 1 kg"><span class="pn">Kreatin Monohydrat 1 kg</span><code>/produkte/kreatin</code></button><button class="" data-page="Pre-Workout Apfel"><span class="pn">Pre-Workout Apfel</span><code>/produkte/pre-workout</code></button><button class="" data-page="Whey Protein Schoko"><span class="pn">Whey Protein Schoko</span><code>/produkte/whey</code></button></div><div class="pgrp"><div class="grp"><span class="gi">⚙️</span>Admin</div><button class="" data-page="Übersicht"><span class="pn">Übersicht</span><code>/admin</code><em>Standard</em></button><button class="" data-page="Bestellungen"><span class="pn">Bestellungen</span><code>/admin/bestellungen</code><em>Standard</em></button><button class="" data-page="Produkte"><span class="pn">Produkte</span><code>/admin/produkte</code><em>Standard</em></button></div><div class="pgrp"><div class="grp"><span class="gi">🧾</span>Kauf & Rechtliches</div><button class="" data-page="Warenkorb"><span class="pn">Warenkorb</span><code>/warenkorb</code></button><button class="" data-page="Checkout (Aussehen)"><span class="pn">Checkout (Aussehen)</span><code>/checkout</code></button><button class="" data-page="Impressum"><span class="pn">Impressum</span><code>/impressum</code><em>🔒</em></button><button class="" data-page="Datenschutz"><span class="pn">Datenschutz</span><code>/datenschutz</code><em>🔒</em></button><button class="" data-page="AGB"><span class="pn">AGB</span><code>/agb</code><em>🔒</em></button></div></div>
   </section>
 </div>
 <script>const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
@@ -1188,7 +1264,7 @@ $$('.dev').forEach(d=>d.onclick=()=>{$$('.dev').forEach(x=>x.classList.toggle('o
 $$('.mbtn').forEach(b=>b.onclick=()=>$$('.mbtn').forEach(x=>x.classList.toggle('on',x===b)));
 $('.info').onclick=e=>{e.stopPropagation();$('#tip').classList.toggle('off')};
 $$('.tool').forEach(t=>t.onclick=()=>{$$('.tool').forEach(x=>x.classList.toggle('on',x===t));$('#toolActions').hidden=t.dataset.tool!=='select'});
-$$('[data-page]').forEach(b=>b.onclick=()=>{$$('[data-page]').forEach(x=>x.classList.toggle('on',x.dataset.page===b.dataset.page));$('#addrInput').textContent=b.querySelector('code').textContent;$('#screenMenu').hidden=true;$('#screenSheet').hidden=true;$('#screenBackdrop').hidden=true;});
+$$('[data-page]').forEach(b=>b.onclick=()=>{$$('[data-page]').forEach(x=>x.classList.toggle('on',x.dataset.page===b.dataset.page));$('#addrInput').textContent=b.dataset.page;$('#pathInput').value=b.querySelector('code').textContent;$('#screenMenu').hidden=true;$('#screenSheet').hidden=true;$('#screenBackdrop').hidden=true;});
 $$('.mtab').forEach(t=>t.onclick=()=>{$$('.mtab').forEach(x=>x.classList.toggle('on',x===t));$('#chatMobile').hidden=t.dataset.mtab!=='chat';$('#historyMobile').hidden=t.dataset.mtab!=='history';});
 $$('.mob').forEach(m=>m.onclick=()=>{const k=m.dataset.m;if(k==='reload')return;if(k==='pages'){$('#screenSheet').hidden=false;$('#screenBackdrop').hidden=false;return;}$$('.mob').forEach(x=>x.classList.toggle('on',x===m));const c=k==='chat';$('#sheet').hidden=!c;$('#sheetBackdrop').hidden=!c;});
 $('#screenBackdrop').onclick=()=>{$('#screenSheet').hidden=true;$('#screenBackdrop').hidden=true};
@@ -1204,4 +1280,10 @@ if(location.hash==='#overview')view('overview');if(location.hash==='#code')view(
 if(location.hash==='#pages')$('#screenMenu').hidden=false;
 
 $$('.ag').forEach(a=>a.onclick=()=>$$('.ag').forEach(x=>x.classList.toggle('on',x===a)));
+
+$$('.hrow .more').forEach(b=>b.onclick=()=>{const d=b.closest('.hrow').querySelector('.hdet');d.hidden=!d.hidden;b.textContent=d.hidden?'Mehr Details ⌄':'Weniger ⌃';});
+$$('.hrow .back').forEach(b=>b.onclick=()=>{b.textContent='✓ Version wiederhergestellt';});
+function syncBm(){const on=$$('#history .hrow').filter(r=>r.querySelector('.bm').classList.contains('on'));$('#bmList').innerHTML='';on.forEach(r=>{const c=r.cloneNode(true);c.querySelector('.hdet').hidden=true;$('#bmList').appendChild(c);});$('#bmEmpty').hidden=on.length>0;}
+$$('#history .bm').forEach(b=>b.onclick=()=>{b.classList.toggle('on');b.textContent=b.classList.contains('on')?'★':'☆';syncBm();});
+if(location.hash==='#history'){$$('.tab')[1].click();const r=$('#history .hrow');r.querySelector('.more').click();$('#history .bm').click();}
 </script></body></html>
